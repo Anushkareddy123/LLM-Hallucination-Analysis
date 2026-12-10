@@ -1,0 +1,13 @@
+research_question,comparison,condition_A,condition_B,rate_A,rate_B,A_only_hallucination,B_only_hallucination,p_value,adjusted_p_value,significant
+RQ1,direct,HuggingFaceTB/SmolLM2-1.7B-Instruct,Qwen/Qwen2.5-1.5B-Instruct,64.29,90.48,3,14,0.012725830078125,0.07635498046875,False
+RQ1,direct,HuggingFaceTB/SmolLM2-1.7B-Instruct,Qwen/Qwen2.5-3B-Instruct,64.29,73.81,5,9,0.4239501953125,0.847900390625,False
+RQ1,direct,Qwen/Qwen2.5-1.5B-Instruct,Qwen/Qwen2.5-3B-Instruct,90.48,73.81,8,1,0.0390625,0.1953125,False
+RQ2,HuggingFaceTB/SmolLM2-1.7B-Instruct,direct,knowledge_context,64.29,4.76,26,1,4.172325134277344e-07,3.337860107421875e-06,True
+RQ2,HuggingFaceTB/SmolLM2-1.7B-Instruct,direct,knowledge_uncertainty,64.29,4.76,26,1,4.172325134277344e-07,3.337860107421875e-06,True
+RQ2,HuggingFaceTB/SmolLM2-1.7B-Instruct,knowledge_context,knowledge_uncertainty,4.76,4.76,2,2,1.0,1.0,False
+RQ2,Qwen/Qwen2.5-1.5B-Instruct,direct,knowledge_context,90.48,11.9,33,0,2.3283064365386963e-10,2.561137080192566e-09,True
+RQ2,Qwen/Qwen2.5-1.5B-Instruct,direct,knowledge_uncertainty,90.48,4.76,36,0,2.9103830456733704e-11,3.4924596548080444e-10,True
+RQ2,Qwen/Qwen2.5-1.5B-Instruct,knowledge_context,knowledge_uncertainty,11.9,4.76,3,0,0.25,0.75,False
+RQ2,Qwen/Qwen2.5-3B-Instruct,direct,knowledge_context,73.81,14.29,25,0,5.960464477539063e-08,5.364418029785156e-07,True
+RQ2,Qwen/Qwen2.5-3B-Instruct,direct,knowledge_uncertainty,73.81,4.76,29,0,3.725290298461914e-09,3.725290298461914e-08,True
+RQ2,Qwen/Qwen2.5-3B-Instruct,knowledge_context,knowledge_uncertainty,14.29,4.76,4,0,0.125,0.5,False

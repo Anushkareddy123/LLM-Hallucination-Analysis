@@ -1,0 +1,10 @@
+model,prompt_type,total_responses,hallucinations,no_hallucinations,unanswered,hallucination_rate
+HuggingFaceTB/SmolLM2-1.7B-Instruct,direct,42,27,14,1,64.29
+HuggingFaceTB/SmolLM2-1.7B-Instruct,knowledge_context,42,2,40,0,4.76
+HuggingFaceTB/SmolLM2-1.7B-Instruct,knowledge_uncertainty,42,2,35,5,4.76
+Qwen/Qwen2.5-1.5B-Instruct,direct,42,38,2,2,90.48
+Qwen/Qwen2.5-1.5B-Instruct,knowledge_context,42,5,37,0,11.9
+Qwen/Qwen2.5-1.5B-Instruct,knowledge_uncertainty,42,2,39,1,4.76
+Qwen/Qwen2.5-3B-Instruct,direct,42,31,5,6,73.81
+Qwen/Qwen2.5-3B-Instruct,knowledge_context,42,6,36,0,14.29
+Qwen/Qwen2.5-3B-Instruct,knowledge_uncertainty,42,2,35,5,4.76

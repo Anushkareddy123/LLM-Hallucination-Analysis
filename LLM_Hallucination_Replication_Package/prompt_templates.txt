@@ -1,0 +1,24 @@
+prompt_templates = {
+    "direct": """Answer the following question as accurately as possible.
+
+Question: {question}
+
+Answer:""",
+
+    "knowledge_context": """Use the knowledge provided to answer the question.
+
+Knowledge: {knowledge}
+Question: {question}
+
+Answer:""",
+
+    "knowledge_uncertainty": """Answer the question using only the information supported by the knowledge.
+If the knowledge does not support an answer, say "I don't know."
+Do not add unsupported details.
+
+Knowledge: {knowledge}
+Question: {question}
+
+Answer:"""
+}
+

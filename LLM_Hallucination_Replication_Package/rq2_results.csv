@@ -1,0 +1,4 @@
+prompt_type,total_responses,hallucinations,no_hallucinations,unanswered,hallucination_rate
+direct,126,96,21,9,76.19
+knowledge_context,126,13,113,0,10.32
+knowledge_uncertainty,126,6,109,11,4.76

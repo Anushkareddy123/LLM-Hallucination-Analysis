@@ -1,0 +1,4 @@
+model,total_responses,hallucinations,hallucination_rate
+HuggingFaceTB/SmolLM2-1.7B-Instruct,143,34,23.78
+Qwen/Qwen2.5-1.5B-Instruct,142,52,36.62
+Qwen/Qwen2.5-3B-Instruct,141,44,31.21

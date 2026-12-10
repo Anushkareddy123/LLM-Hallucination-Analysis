@@ -1,0 +1,7 @@
+research_question,comparison,questions,Q_statistic,degrees_of_freedom,p_value,adjusted_p_value,significant
+RQ1,direct,42,9.3,2,0.009561601930543505,0.028684805791630512,True
+RQ1,knowledge_context,42,4.333333333333333,2,0.11455884399268772,0.22911768798537543,False
+RQ1,knowledge_uncertainty,42,0.0,2,1.0,1.0,False
+RQ2,HuggingFaceTB/SmolLM2-1.7B-Instruct,42,43.10344827586207,2,4.3672206155211166e-10,1.7468882462084467e-09,True
+RQ2,Qwen/Qwen2.5-1.5B-Instruct,42,66.5,2,3.628344178047043e-15,2.177006506828226e-14,True
+RQ2,Qwen/Qwen2.5-3B-Instruct,42,51.10344827586207,2,7.998843574132033e-12,3.9994217870660166e-11,True
